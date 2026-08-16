@@ -1,0 +1,53 @@
+/* ============================================================
+   TOKENS — fuente de verdad de color, tipo y espacio.
+   Paleta y fuentes LOCKEADAS (ver Craft · Design System).
+   El color es EVENTO, no ambiente: los acentos se usan con restricción.
+   ============================================================ */
+
+:root {
+  /* --- Color --- */
+  --bg:        #0F171A; /* fondo base, oscuro con temperatura (no negro absoluto) */
+  --bg-2:      #0A1013; /* fondo más profundo, para capas/contraste */
+  --text:      #EAE6DF; /* texto principal, cálido */
+  --text-dim:  #8A9499; /* texto tenue, metadatos */
+
+  --orange:    #FE7E3C; /* acento — evento */
+  --red:       #E4201B; /* acento — evento */
+  --lagoon:    #0E6873; /* acento — evento */
+
+  /* --- Tipografía (roles) --- */
+  --font-display: 'Young Serif', Georgia, serif;        /* la mirada / el oficio */
+  --font-body:    'Google Sans', system-ui, sans-serif; /* el sistema / hoy */
+  --font-accent:  'League Script', cursive;             /* momento lírico — racionado */
+
+  /* Escala tipográfica fluida (base de diseño: 1440px).
+     clamp(min, preferido-vw, max) para que no se rompa fuera de rango. */
+  --step--1: clamp(0.83rem, 0.80rem + 0.15vw, 0.94rem);
+  --step-0:  clamp(1.00rem, 0.95rem + 0.25vw, 1.15rem);
+  --step-1:  clamp(1.35rem, 1.20rem + 0.75vw, 1.80rem);
+  --step-2:  clamp(1.90rem, 1.55rem + 1.75vw, 3.00rem);
+  --step-3:  clamp(2.60rem, 1.90rem + 3.50vw, 5.00rem);
+  --step-4:  clamp(3.40rem, 2.10rem + 6.50vw, 8.00rem); /* display grande / tesis */
+
+  /* --- Espacio (ritmo de 8) --- */
+  --space-1: 0.5rem;
+  --space-2: 1rem;
+  --space-3: 1.5rem;
+  --space-4: 2.5rem;
+  --space-5: 4rem;
+  --space-6: 6.5rem;
+  --space-7: 10rem;
+
+  /* --- Layout --- */
+  --measure: 68ch;     /* ancho de lectura cómodo para body */
+  --gutter: clamp(1.25rem, 0.8rem + 3vw, 4rem);
+  --maxw: 1440px;      /* base de diseño */
+
+  /* --- Grano / textura --- */
+  --grain-opacity: 0.05;
+
+  /* --- Motion --- */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --dur-1: 0.4s;
+  --dur-2: 0.8s;
+}

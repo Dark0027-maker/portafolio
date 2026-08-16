@@ -1,0 +1,45 @@
+/* ============================================================
+   FUENTES — self-host (sin CDN crítico). Las 3 son OFL.
+   Coloca los .woff2 en /public/fonts/ (ver README · paso "Fuentes").
+
+   Archivos esperados:
+     - young-serif-regular.woff2        (1 peso)
+     - google-sans-variable.woff2       (variable: wght 100–900)
+     - google-sans-italic-variable.woff2(variable italic, opcional)
+     - league-script-regular.woff2      (1 peso)
+   ============================================================ */
+
+/* --- Young Serif — DISPLAY (1 solo peso, sin itálica) --- */
+@font-face {
+  font-family: 'Young Serif';
+  src: url('/fonts/young-serif-regular.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* --- Google Sans — BODY (variable) --- */
+@font-face {
+  font-family: 'Google Sans';
+  src: url('/fonts/google-sans-variable.woff2') format('woff2-variations');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+/* Italic real (eje Italic). Opcional: solo si bajas el archivo italic. */
+@font-face {
+  font-family: 'Google Sans';
+  src: url('/fonts/google-sans-italic-variable.woff2') format('woff2-variations');
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* --- League Script — ACENTO (1 solo peso). Racionar. --- */
+@font-face {
+  font-family: 'League Script';
+  src: url('/fonts/league-script-regular.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

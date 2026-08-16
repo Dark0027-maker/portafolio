@@ -1,0 +1,20 @@
+{
+  "name": "portafolio-dark0",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Portafolio web — Oswaldo Santiago (Dark0). Director creativo audiovisual AI-forward.",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.0",
+    "vite": "^6.0.0"
+  },
+  "dependencies": {
+    "gsap": "^3.13.0",
+    "lenis": "^1.1.14"
+  }
+}
