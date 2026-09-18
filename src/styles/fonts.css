@@ -26,14 +26,6 @@
   font-style: normal;
   font-display: swap;
 }
-/* Italic real (eje Italic). Opcional: solo si bajas el archivo italic. */
-@font-face {
-  font-family: 'Google Sans';
-  src: url('/fonts/google-sans-italic-variable.woff2') format('woff2-variations');
-  font-weight: 100 900;
-  font-style: italic;
-  font-display: swap;
-}
 
 /* --- League Script — ACENTO (1 solo peso). Racionar. --- */
 @font-face {

@@ -1,0 +1,64 @@
+.entrada { align-items: center; text-align: center; overflow: hidden; }
+.entrada__stage {
+  display: flex; flex-direction: column; align-items: center;
+  gap: clamp(2rem, 1.5rem + 3vw, 4rem);
+}
+
+/* Ojo (placeholder) */
+.eye {
+  --eye-open: 1;
+  width: min(60vmin, 520px);
+  aspect-ratio: 1 / 1;
+  display: grid; place-items: center;
+  clip-path: ellipse(52% calc(var(--eye-open) * 50% + 0.6%) at 50% 50%);
+  will-change: clip-path;
+}
+.eye__globe {
+  position: relative; width: 100%; aspect-ratio: 1/1; border-radius: 50%;
+  background: radial-gradient(circle at 50% 50%, rgba(18,32,36,0) 55%, #0A1013 78%);
+  display: grid; place-items: center;
+}
+.eye__iris {
+  position: relative; width: 46%; aspect-ratio: 1/1; border-radius: 50%;
+  background: radial-gradient(circle at 50% 50%, #FE7E3C 0%, #E4201B 14%, #0E6873 42%, #0A2A30 72%, #06171A 100%);
+  box-shadow: 0 0 60px -10px rgba(14,104,115,0.67), inset 0 0 40px -8px #000;
+  display: grid; place-items: center;
+}
+.eye__pupil {
+  width: 38%; aspect-ratio: 1/1; border-radius: 50%;
+  background: radial-gradient(circle at 50% 40%, #05100F, #000);
+  box-shadow: inset 0 0 12px #000; will-change: transform;
+}
+.eye__glint {
+  position: absolute; top: 30%; left: 38%; width: 10%; aspect-ratio: 1/1;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(234,230,223,0.8), rgba(234,230,223,0) 70%);
+  filter: blur(1px);
+}
+
+/* Cita */
+.entrada__quote { margin: 0; max-width: 22ch; }
+.quote { font-size: clamp(1.8rem, 1.2rem + 3vw, 3.4rem); line-height: 1.25; color: var(--text); }
+.quote__author {
+  margin-top: var(--space-2); font-family: var(--font-body);
+  font-size: var(--step--1); letter-spacing: 0.02em; color: var(--text-dim);
+}
+
+/* Scroll hint */
+.scroll-hint {
+  position: absolute; bottom: var(--space-4); left: 50%; transform: translateX(-50%);
+  display: flex; flex-direction: column; align-items: center; gap: 0.6rem; color: var(--text-dim);
+}
+.scroll-hint__label { font-family: var(--font-body); font-size: 0.72rem; letter-spacing: 0.35em; text-transform: uppercase; }
+.scroll-hint__line { width: 1px; height: 42px; background: linear-gradient(var(--text-dim), transparent); }
+
+/* Estados iniciales solo cuando JS controla la animación */
+.js-anim .eye { --eye-open: 0; }
+.js-anim .entrada__quote,
+.js-anim .scroll-hint { opacity: 0; }
+
+@media (prefers-reduced-motion: reduce) {
+  .js-anim .eye { --eye-open: 1; }
+  .js-anim .entrada__quote,
+  .js-anim .scroll-hint { opacity: 1; }
+}

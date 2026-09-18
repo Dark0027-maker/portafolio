@@ -4,54 +4,41 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Oswaldo Santiago — Director Creativo Audiovisual</title>
-    <meta
-      name="description"
-      content="Director creativo audiovisual AI-forward. CDMX."
-    />
+    <meta name="description" content="Director creativo audiovisual AI-forward. CDMX." />
+    <script>document.documentElement.classList.add('js-anim')</script>
   </head>
   <body>
-    <!-- Capa de grano global -->
     <div class="grain" aria-hidden="true"></div>
 
     <main>
-      <!-- 1 · ENTRADA / tesis (el ojo) -->
-      <section id="entrada" class="section" data-section="entrada">
-        <div class="section__inner">
-          <!-- El ojo se monta en S3: video-loop (alfa) + pupila PNG que sigue el cursor -->
-          <div id="eye" class="eye" aria-hidden="true"></div>
-          <!-- Tesis (copy LOCKEADO, se maqueta en S3) -->
+      <!-- 1 · ENTRADA -->
+      <section id="entrada" class="section entrada" data-section="entrada">
+        <div class="entrada__stage">
+          <div id="eye" class="eye" aria-hidden="true">
+            <div class="eye__globe">
+              <div class="eye__iris">
+                <div class="eye__pupil"></div>
+              </div>
+              <div class="eye__glint"></div>
+            </div>
+          </div>
+          <figure class="entrada__quote">
+            <blockquote class="quote accent">La visión es el arte de ver lo invisible para los demás.</blockquote>
+            <figcaption class="quote__author">— Jonathan Swift</figcaption>
+          </figure>
+        </div>
+        <div class="scroll-hint" aria-hidden="true">
+          <span class="scroll-hint__label">scroll</span>
+          <span class="scroll-hint__line"></span>
         </div>
       </section>
 
-      <!-- 2 · QUIÉN SOY (fragmentos, no bio) -->
-      <section id="quien-soy" class="section" data-section="quien-soy">
-        <div class="section__inner"></div>
-      </section>
-
-      <!-- 3 · REEL (clímax) -->
-      <section id="reel" class="section" data-section="reel">
-        <div class="section__inner"></div>
-      </section>
-
-      <!-- 4 · PORTAFOLIO (4×16:9 + 4×9:16 + 4×3:2) -->
-      <section id="portafolio" class="section" data-section="portafolio">
-        <div class="section__inner"></div>
-      </section>
-
-      <!-- 5 · IA (el qué / la magia) -->
-      <section id="ia" class="section" data-section="ia">
-        <div class="section__inner"></div>
-      </section>
-
-      <!-- 6 · CÓMO TRABAJO (el cómo / el método) -->
-      <section id="como-trabajo" class="section" data-section="como-trabajo">
-        <div class="section__inner"></div>
-      </section>
-
-      <!-- 7 · CIERRE / la petición (interactivo) -->
-      <section id="cierre" class="section" data-section="cierre">
-        <div class="section__inner"></div>
-      </section>
+      <section id="quien-soy" class="section" data-section="quien-soy"><div class="section__inner"></div></section>
+      <section id="reel" class="section" data-section="reel"><div class="section__inner"></div></section>
+      <section id="portafolio" class="section" data-section="portafolio"><div class="section__inner"></div></section>
+      <section id="ia" class="section" data-section="ia"><div class="section__inner"></div></section>
+      <section id="como-trabajo" class="section" data-section="como-trabajo"><div class="section__inner"></div></section>
+      <section id="cierre" class="section" data-section="cierre"><div class="section__inner"></div></section>
     </main>
 
     <script type="module" src="/src/main.ts"></script>
